@@ -1,0 +1,1 @@
+Testi italiani delle carte: presi dal progetto Forge (github.com/Card-Forge/forge, licenza GPL-3.0, file cardnames-it-IT.txt), con alcune traduzioni aggiunte a mano. Magic: The Gathering è di Wizards of the Coast. Progetto privato non ufficiale.
